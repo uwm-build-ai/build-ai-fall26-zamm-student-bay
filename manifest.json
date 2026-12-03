@@ -458,5 +458,42 @@
     "note": "poc 1 · poc"
    }
   ]
+ },
+ "my_market": {
+  "sha": "347eaa39f153c6da436ab1c21a142ed597e56336",
+  "entry": "module_10/app.md",
+  "files": [
+   "module_10/app.md",
+   "module_10/market.md",
+   "module_10/_marketplace.md",
+   "module_09/app.md",
+   "module_09/first_feature.md",
+   "module_08/app.md",
+   "module_08/welcome.md",
+   "module_08/zim.yaml",
+   "module_08/pitch.yaml",
+   "module_08/map.md",
+   "module_08/features.yaml",
+   "module_01/cv.md"
+  ],
+  "by": "zamm-student",
+  "engine": "bbc4f2a",
+  "at": "2026-12-03T15:00:31.406Z",
+  "history": [
+   {
+    "sha": "347eaa39f153c6da436ab1c21a142ed597e56336",
+    "at": "2026-12-03T15:00:31.406Z",
+    "entry": "module_10/app.md",
+    "engine": "bbc4f2a",
+    "parts": [
+     "import",
+     "runner",
+     "datagrid",
+     "tabs"
+    ],
+    "todo": 0,
+    "note": "v0"
+   }
+  ]
  }
 }
