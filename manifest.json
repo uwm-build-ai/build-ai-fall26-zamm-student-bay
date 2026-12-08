@@ -460,7 +460,7 @@
   ]
  },
  "my_market": {
-  "sha": "347eaa39f153c6da436ab1c21a142ed597e56336",
+  "sha": "1118884bdc2f307f9b1e6836ca5bc2ada6dc20d9",
   "entry": "module_10/app.md",
   "files": [
    "module_10/app.md",
@@ -477,9 +477,23 @@
    "module_01/cv.md"
   ],
   "by": "zamm-student",
-  "engine": "bbc4f2a",
-  "at": "2026-12-03T15:00:31.406Z",
+  "engine": "b1e3188",
+  "at": "2026-12-08T17:24:52.464Z",
   "history": [
+   {
+    "sha": "1118884bdc2f307f9b1e6836ca5bc2ada6dc20d9",
+    "at": "2026-12-08T17:24:52.464Z",
+    "entry": "module_10/app.md",
+    "engine": "b1e3188",
+    "parts": [
+     "import",
+     "runner",
+     "datagrid",
+     "tabs"
+    ],
+    "todo": 0,
+    "note": "Delete courses/micro_build_ai/module_10 directory · vx"
+   },
    {
     "sha": "347eaa39f153c6da436ab1c21a142ed597e56336",
     "at": "2026-12-03T15:00:31.406Z",
