@@ -460,7 +460,7 @@
   ]
  },
  "my_market": {
-  "sha": "110a1a12ff19b9b2608aa5db0c2f82303687666c",
+  "sha": "7ed36b4d87335f45a307f531185dc906d8c7ec25",
   "entry": "module_10/app.md",
   "files": [
    "module_10/app.md",
@@ -478,9 +478,24 @@
    "module_01/cv.md"
   ],
   "by": "zamm-student",
-  "engine": "67bc480",
-  "at": "2026-12-10T18:38:17.411Z",
+  "engine": "2627f17",
+  "at": "2026-12-25T20:54:55.566Z",
   "history": [
+   {
+    "sha": "7ed36b4d87335f45a307f531185dc906d8c7ec25",
+    "at": "2026-12-25T20:54:55.566Z",
+    "entry": "module_10/app.md",
+    "engine": "2627f17",
+    "parts": [
+     "import",
+     "runner",
+     "datagrid",
+     "tabs",
+     "video"
+    ],
+    "todo": 0,
+    "note": "new"
+   },
    {
     "sha": "110a1a12ff19b9b2608aa5db0c2f82303687666c",
     "at": "2026-12-10T18:38:17.411Z",
