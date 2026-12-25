@@ -1,0 +1,7 @@
+# The databases this course's pages name, by a short name (Michel, 2026-10-17).
+# [the shelter](supabase://shelter) on a page reads its address and key here,
+# for every page in this folder and below. A public (publishable) key only —
+# never the secret one.
+shelter:
+  url: https://eyqvybxaixhfsjquhacq.supabase.co
+  key: sb_publishable_GQeKWlNFVI53_kvMW1rPLw_B00jofQq
